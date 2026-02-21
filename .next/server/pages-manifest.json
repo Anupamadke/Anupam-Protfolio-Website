@@ -1,0 +1,9 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/projects/[id]": "pages/projects/[id].js",
+  "/projects": "pages/projects.js",
+  "/projects-2": "pages/projects-2.js",
+  "/projects-5": "pages/projects-5.js"
+}

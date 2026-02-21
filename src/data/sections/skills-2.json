@@ -1,0 +1,29 @@
+{
+    "title": "Technical Skills",
+    "items": [
+        {
+            "label": "Facebook & Google Ads",
+            "value": "95"
+        },
+        {
+            "label": "Google Analytics",
+            "value": "90"
+        },
+        {
+            "label": "SEO & Optimization",
+            "value": "85"
+        },
+        {
+            "label": "Power BI & Tableau",
+            "value": "85"
+        },
+        {
+            "label": "Python & Data Studio",
+            "value": "80"
+        },
+        {
+            "label": "Photoshop & Premiere Pro",
+            "value": "80"
+        }
+    ]
+}

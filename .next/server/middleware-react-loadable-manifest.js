@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST={"projects-5.jsx -> @components/sliders/Projects":{"id":"projects-5.jsx -> @components/sliders/Projects","files":["static/chunks/src_components_sliders_Projects_jsx.js"]}}

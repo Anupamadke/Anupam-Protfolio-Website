@@ -1,0 +1,21 @@
+{
+    "title": "Soft Skills",
+    "items": [
+        {
+            "label": "Campaign Management",
+            "value": "95"
+        },
+        {
+            "label": "Data Analysis",
+            "value": "90"
+        },
+        {
+            "label": "Team Leadership",
+            "value": "85"
+        },
+        {
+            "label": "Brand Strategy",
+            "value": "80"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "avatar": {
+        "image": "/img/person/avatar.jpg",
+        "alt": "Anupam Adke"
+    },
+    "title": "Hi! My name is Anupam, <br/>i’m a Digital Marketer based in Mumbai",
+    "description": "I am a results-driven Digital Marketing Professional with expertise in Facebook Ads, Google Ads, SEO, and Analytics. With a proven track record of scaling businesses, I specialize in crafting data-driven strategies that enhance brand presence and drive sales. Let's collaborate to elevate your digital marketing efforts!",
+    "signature": {
+        "image": "/img/person/sign.png",
+        "alt": "signature"
+    }
+}
